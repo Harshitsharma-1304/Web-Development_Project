@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Menu</title>
+
+    <style>
+        body {
+            background-color: #fadede;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: rgb(231, 76, 33);
+            font-size: 35px;
+        }
+
+        .menu-section {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .menu-item {
+            background-color: white;
+            width: 250px;
+            padding: 15px;
+            border: 2px solid brown;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .menu-item img {
+            width: 200px;
+            height: 150px;
+            border-radius: 8px;
+        }
+
+        .menu-item h3 {
+            color: darkgreen;
+            font-size: 22px;
+        }
+
+        .menu-item p {
+            color: #555;
+            font-size: 16px;
+        }
+
+        .price {
+            color: rgb(221, 225, 237);
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        footer p {
+            font-size: 16px;
+            margin: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Restaurant Menu</h1>
+
+    <div class="menu-section">
+
+        <div class="menu-item">
+            <h3>1. Dal & Rice</h3>
+            <img src="dal_rice.jpg" alt="Dal & Rice">
+            <p>A traditional Indian dish consisting of lentils served with steamed rice.</p>
+            <p class="price">Price: Rs. 120</p>
+        </div>
+
+        <div class="menu-item">
+            <h3>2. Chole Bhature</h3>
+            <img src="chole_bhature.jpg" alt="Chole Bhature">
+            <p>A popular Indian dish consisting of spicy chickpeas served with deep-fried bread.</p>
+            <p class="price">Price: Rs. 100</p>
+        </div>
+
+        <div class="menu-item">
+            <h3>3. Pizza</h3>
+            <img src="pizza.jpg" alt="Pizza">
+            <p>Delicious cheese pizza with fresh vegetables.</p>
+            <p class="price">Price: Rs. 250</p>
+        </div>
+
+        <div class="menu-item">
+            <h3>4. Sandwich</h3>
+            <img src="sandwich.jpg" alt="Sandwich">
+            <p>Grilled sandwich with fresh vegetables.</p>
+            <p class="price">Price: Rs. 80</p>
+        </div>
+
+    </div>
+
+    <footer>
+        <h3>Details</h3>
+        <p>My Name: Harshit Sharma</p>
+        <p>Ad no: 2026B15310493</p>
+        <p>Class: AIML-3</p>
+    </footer>
+
+</body>
+</html>
